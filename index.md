@@ -96,13 +96,24 @@ Under the Kenya Data Protection Act, 2019, you have the right to access, rectify
 
 ### 8. Account Information & Deletion
 
-You may review, change, or terminate your account at any time through the App's settings or by contacting us.
+As a user of **[Your App Name]**, you have the right to review, change, or terminate your account at any time.
 
-Upon your request to terminate your account, we will deactivate or delete your account and information from our active databases. However, please note that we may be required to retain certain information for a longer period to comply with legal obligations (e.g., financial records for tax and accounting purposes), to prevent fraud, troubleshoot problems, assist with investigations, or enforce our Terms of Service. Anonymized data may persist in our logs or backups.
+#### How to Request Account Deletion
+
+You can request the deletion of your account and data through one of two methods:
+
+1.  **In-App Deletion:** Navigate to the 'Settings' section within the app, select 'Account', and choose the 'Delete Account' option.
+2.  **Web Request:** If you cannot access the app, you can send an email directly to our support team at **estateflowapp@gmail.com**. Please use the subject line "Account Deletion Request" and include the email or username of the account you wish to delete.
+
+#### The Deletion Process
+
+Upon your request to terminate your account, we will deactivate or delete your account and associated information from our active databases. This includes your user profile, app settings, and any content you have created (e.g., property listings, tenant requests, etc.).
+
+Please note that we may be required by law to retain certain information for a longer period (e.g., for financial records, fraud prevention, or to enforce our Terms of Service). Any such information that is retained will be anonymized where possible and securely stored.
 
 ### 9. Contact Us
 
 If you have questions or comments about this Privacy Policy, please contact us at:
 
 **EstateFlow**
-**support@estateflow.com**
+**estateflowapp@gmail.com**
