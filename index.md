@@ -96,7 +96,7 @@ Under the Kenya Data Protection Act, 2019, you have the right to access, rectify
 
 ### 8. Account Information & Deletion
 
-As a user of **[Your App Name]**, you have the right to review, change, or terminate your account at any time.
+As a user of **EstateFlow**, you have the right to review, change, or terminate your account at any time.
 
 #### How to Request Account Deletion
 
