@@ -1,3 +1,14 @@
+# EstateFlow App
+
+* EstateFlow is a technology platform that facilitates connections between Users for the purpose of property rental and sale transactions.
+* **We are not a real estate broker, agent, property manager, or legal/financial advisor.** We do not own, lease, sell, manage, or inspect any properties listed on the Service.
+* We do not verify the identity of Users or the accuracy, legality, safety, or condition of Listings beyond the scope of our standard platform features.
+* All agreements (e.g., lease agreements, sale agreements) are solely between the interacting Users. We are not a party to such agreements and disclaim all liability related thereto. Users are responsible for their own due diligence and are strongly encouraged to seek independent legal and financial advice.
+
+
+For support, please contact us at: **estateflowapp@gmail.com**
+
+
 # Privacy Policy for EstateFlow
 
 **Last Updated: June 19, 2025**
